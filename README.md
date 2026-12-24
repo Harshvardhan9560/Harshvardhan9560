@@ -1,143 +1,121 @@
-# Hi, I'm Harshvardhan Singh 👋
+\# Hi, I'm Harshvardhan Singh 👋
 
-### Full Stack Developer | CSE Student | Problem Solver
+I'm a Computer Science student who enjoys building web applications, solving DSA problems, and learning new technologies. Currently focusing on Full Stack Web Development and strengthening my problem-solving skills.
 
-I'm a Computer Science undergraduate at **ABES Engineering College**, passionate about building web applications, solving Data Structures & Algorithms problems, and exploring emerging technologies.
+\<p align="center">
+&#x20; \<a href="mailto:harshvardhan.singh.work09@gmail.com">
+&#x20;   \<img src="[https://img.shields.io/badge/Email-harshvardhan.singh.work09@gmail.com-c14438?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-harshvardhan.singh.work09@gmail.com-c14438?style=for-the-badge\&logo=gmail\&logoColor=white)" />
+&#x20; \</a>
+&#x20; \&nbsp;
+&#x20; \<a href="[https://www.linkedin.com/in/harshvardhan-singh-550a48336/](https://www.linkedin.com/in/harshvardhan-singh-550a48336/)">
+&#x20;   \<img src="[https://img.shields.io/badge/LinkedIn-Harshvardhan%20Singh-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-Harshvardhan%20Singh-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" />
+&#x20; \</a>
+\</p>
 
-Currently focused on **MERN Stack Development**, strengthening my problem-solving skills, and building practical projects.
+\---
 
----
+\## 👨‍💻 About Me
 
-## 👨‍💻 About Me
+\- 🎓 B.Tech CSE Student
+\- 🌱 Currently learning \*\*Node.js, Express.js, MongoDB and React\*\*
+\- 💻 Solving Data Structures & Algorithms problems regularly
+\- 🚀 Interested in Full Stack Development and AI/ML
+\- 📚 Always trying to build projects while learning
 
-- 🎓 B.Tech in Computer Science & Engineering (2024–2028)
-- 🏫 ABES Engineering College
-- 💻 Focused on Full Stack Development (MERN)
-- 🧠 Practicing Data Structures & Algorithms using C++
-- 🚀 Building real-world web applications
-- 🤖 Exploring Artificial Intelligence and Machine Learning
-- 🎯 Aspiring Software Development Engineer
+\---
 
----
+\## 🛠 Tech Stack
 
-## 🛠️ Tech Stack
+\### Languages
 
-**Languages**
+![C]\([https://img.shields.io/badge/C-00599C?style=flat-square&logo=c&logoColor=white](https://img.shields.io/badge/C-00599C?style=flat-square\&logo=c\&logoColor=white))
+![C++]\([https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white](https://img.shields.io/badge/C++-00599C?style=flat-square\&logo=cplusplus\&logoColor=white))
+![Python]\([https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white](https://img.shields.io/badge/Python-3776AB?style=flat-square\&logo=python\&logoColor=white))
+![Java]\([https://img.shields.io/badge/Java-orange?style=flat-square&logo=openjdk&logoColor=white](https://img.shields.io/badge/Java-orange?style=flat-square\&logo=openjdk\&logoColor=white))
+![JavaScript]\([https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square\&logo=javascript\&logoColor=black))
 
+\### Frontend
 
+![HTML]\([https://img.shields.io/badge/HTML-E34F26?style=flat-square&logo=html5&logoColor=white](https://img.shields.io/badge/HTML-E34F26?style=flat-square\&logo=html5\&logoColor=white))
+![CSS]\([https://img.shields.io/badge/CSS-1572B6?style=flat-square&logo=css3&logoColor=white](https://img.shields.io/badge/CSS-1572B6?style=flat-square\&logo=css3\&logoColor=white))
+![Bootstrap]\([https://img.shields.io/badge/Bootstrap-7952B3?style=flat-square&logo=bootstrap&logoColor=white](https://img.shields.io/badge/Bootstrap-7952B3?style=flat-square\&logo=bootstrap\&logoColor=white))
+![React]\([https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB](https://img.shields.io/badge/React-20232A?style=flat-square\&logo=react\&logoColor=61DAFB))
 
-\
+\### Backend
 
+![Node.js]\([https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white](https://img.shields.io/badge/Node.js-339933?style=flat-square\&logo=nodedotjs\&logoColor=white))
+![Express.js]\([https://img.shields.io/badge/Express.js-000000?style=flat-square&logo=express&logoColor=white](https://img.shields.io/badge/Express.js-000000?style=flat-square\&logo=express\&logoColor=white))
+![EJS]\([https://img.shields.io/badge/EJS-B4CA65?style=flat-square](https://img.shields.io/badge/EJS-B4CA65?style=flat-square))
 
-**Frontend Development**
+\### Database
 
+![MongoDB]\([https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white](https://img.shields.io/badge/MongoDB-47A248?style=flat-square\&logo=mongodb\&logoColor=white))
+![MongoDB Atlas]\([https://img.shields.io/badge/MongoDB_Atlas-47A248?style=flat-square&logo=mongodb&logoColor=white](https://img.shields.io/badge/MongoDB_Atlas-47A248?style=flat-square\&logo=mongodb\&logoColor=white))
+![MySQL]\([https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white](https://img.shields.io/badge/MySQL-4479A1?style=flat-square\&logo=mysql\&logoColor=white))
 
+\### Tools
 
+![Git]\([https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white](https://img.shields.io/badge/Git-F05032?style=flat-square\&logo=git\&logoColor=white))
+![GitHub]\([https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=flat-square\&logo=github\&logoColor=white))
+![VS Code]\([https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white](https://img.shields.io/badge/VS_Code-007ACC?style=flat-square\&logo=visualstudiocode\&logoColor=white))
+![Postman]\([https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white](https://img.shields.io/badge/Postman-FF6C37?style=flat-square\&logo=postman\&logoColor=white))
 
-\
+\### Learning
 
+\- Machine Learning
+\- NumPy
+\- Pandas
+\- Scikit-Learn
 
-**Backend Development**
+\---
 
+\## 🚀 Projects
 
-\
-
-
-**Databases**
-
-\
-
-
-**Tools & Technologies**
-
-
-
-\
-
-
-**AI / Machine Learning (Learning)**
-
-
-
-\
-
-
----
-
-## 🚀 Featured Projects
-
-### 🌍 JOURNEY
-
-A web application focused on discovering and sharing location-based audio memories.
-
-- Interactive map-based exploration
-- Audio recording and memory sharing
-- User authentication and profiles
-- Privacy controls for location sharing
-- Built with React, Node.js, Express.js and MongoDB
-
-**Tech:** React, Node.js, Express.js, MongoDB, Leaflet
-
----
-
-### 💻 DevMate
-
-A developer-focused web application built using the MERN stack.
-
-- User authentication and authorization
-- JWT-based authentication
-- Backend API development
-- MongoDB integration
-- Redis integration
-
-**Tech:** MongoDB, Express.js, React, Node.js, Redis
-
----
-
-### 🤖 HCL University Chatbot
-
-An AI/ML-based chatbot developed to answer university-related queries.
-
-- Text-based query processing
-- TF-IDF feature extraction
-- Machine learning classification
-- Built using Python and Streamlit
-
-**Tech:** Python, Scikit-learn, TF-IDF, LinearSVC, Streamlit
-
----
-
-### 🏡 SpaceHeaven
+\### 🏡 SpaceHeaven
 
 A property listing web application inspired by Airbnb.
 
-- Create, edit and delete property listings
-- View detailed property information
-- MongoDB Atlas integration
+\*\*Tech Used\*\*
 
-**Tech:** Node.js, Express.js, MongoDB, Mongoose, EJS, Bootstrap
+\- Node.js
+\- Express.js
+\- MongoDB Atlas
+\- Mongoose
+\- EJS
+\- Bootstrap
 
-🔗 [Live Demo](https://space-heaven.vercel.app)
+\*\*Features\*\*
 
----
+\- Create Listings
+\- Edit Listings
+\- Delete Listings
+\- View Property Details
+\- MongoDB Atlas Integration
+\- Deployed on Vercel
 
-## 📊 GitHub Statistics
+🔗 [https://space-heaven.vercel.app](https://space-heaven.vercel.app)
+
+\---
+
+\## 📊 GitHub Stats
 
 \<p align="center">
-&#x20; \<img src="[https://github-readme-stats.vercel.app/api?username=Harshvardhan9560&show_icons=true&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api?username=Harshvardhan9560\&show_icons=true\&theme=tokyonight\&hide_border=true)" height="165" />
-&#x20; \<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=Harshvardhan9560&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=Harshvardhan9560\&layout=compact\&theme=tokyonight\&hide_border=true)" height="165" />
+\<img src="[https://github-readme-stats.vercel.app/api?username=Harshvardhan9560&show_icons=true&theme=tokyonight](https://github-readme-stats.vercel.app/api?username=Harshvardhan9560\&show_icons=true\&theme=tokyonight)"/>
+
+\<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=Harshvardhan9560&layout=compact&theme=tokyonight](https://github-readme-stats.vercel.app/api/top-langs/?username=Harshvardhan9560\&layout=compact\&theme=tokyonight)"/>
 \</p>
 
-\<p align="center">
-&#x20; \<img src="[https://streak-stats.demolab.com?user=Harshvardhan9560&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=Harshvardhan9560\&theme=tokyonight\&hide_border=true)" />
-\</p>
+\---
 
----
+\## 📫 Connect With Me
 
-## 🤝 Connect With Me
+📧 \*\*Email\*\*
 
-\<p align="left">   \<a href="mailto\:harshvardhan.singh.work09\@gmail.com">     \<img src="[https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-D14836?style=for-the-badge\&logo=gmail\&logoColor=white)" />   \</a>   \<a href="[https://www.linkedin.com/in/harshvardhan-singh-550a48336/](https://www.linkedin.com/in/harshvardhan-singh-550a48336/)">     \<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" />   \</a>   \<a href="[https://github.com/Harshvardhan9560](https://github.com/Harshvardhan9560)">     \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" />   \</a> \</p>
+harshvardhan.singh.work09@gmail.com
 
----
+💼 \*\*LinkedIn\*\*
 
-\<p align="center">   \<i>Building, learning, and improving one commit at a time. 🚀\</i> \</p>
+[https://www.linkedin.com/in/harshvardhan-singh-550a48336/](https://www.linkedin.com/in/harshvardhan-singh-550a48336/)
+
+⭐ Thanks for visiting my profile!
+&#x20;here is my old data based on recent update create new readme
